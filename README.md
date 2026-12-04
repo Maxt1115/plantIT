@@ -12,6 +12,7 @@ plantIT is a species-aware plant monitor built on a Seeed XIAO ESP32-S3 Sense fo
 - Seeed XIAO ESP32S3 Sense (with camera and antenna)
 - Seeed XIAO Expansion Board (OLED screen, button)
 - SunFounder ST0160 capacitive soil moisture sensor, connected to A0
+- Make sure to change the WiFi connection if you are unable to use CaseRegistered
 
 ## Setup
 1. Install the Arduino IDE and the **esp32 by Espressif** board package.
